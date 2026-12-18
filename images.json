@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "images": [
+    {
+      "name": "001.jpg",
+      "category": "Tranh tô màu",
+      "path": "images/001.jpg"
+    }
+  ]
+}
